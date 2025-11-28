@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.wrapper {
+  text-align: center;
+}
+
+button {
+  background: #007bff;
+  border: none;
+  color: white;
+  padding: 12px 18px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+button:hover {
+  background: #0056b3;
+}
+
+/* OVERLAY */
+#overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.95);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#overlay img {
+  width: 350px;
+  border-radius: 15px;
+}

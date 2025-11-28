@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Activando Premium...</title>
+  <link rel="stylesheet" href="acti.css">
+</head>
+
+<body>
+
+  <div class="wrapper">
+    <h1>Procesando activación...</h1>
+    <p>Por favor espera un momento…</p>
+
+    <button id="activateBtn">Finalizar activación</button>
+  </div>
+
+  <!-- OVERLAY que no se puede cerrar -->
+  <div id="overlay">
+    <img src="img.jpg" alt="premium">
+  </div>
+
+  <script>
+    const overlay = document.getElementById("overlay");
+    const button = document.getElementById("activateBtn");
+
+    // Cuando presiona el botón, aparece la imagen y ya no se va jamás
+    button.addEventListener("click", () => {
+      overlay.style.display = "flex";
+    });
+  </script>
+
+</body>
+</html>
